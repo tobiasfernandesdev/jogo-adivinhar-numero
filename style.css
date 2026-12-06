@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #f1f5f9;
+  color: #172033;
+  font-family: Arial, sans-serif;
+}
+
+.game {
+  width: min(100%, 440px);
+  padding: 32px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 12px 32px rgb(23 32 51 / 12%);
+}
+
+h1 {
+  margin-top: 0;
+  color: #2356c4;
+  font-size: 1.8rem;
+}
+
+.instructions {
+  line-height: 1.5;
+}
+
+label {
+  display: block;
+  margin: 24px 0 8px;
+  font-weight: 700;
+}
+
+.guess-controls {
+  display: flex;
+  gap: 8px;
+}
+
+input,
+button {
+  min-height: 44px;
+  border-radius: 8px;
+  font: inherit;
+}
+
+input {
+  min-width: 0;
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #9aa8bd;
+}
+
+button {
+  padding: 8px 16px;
+  border: 0;
+  background: #2356c4;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #19449f;
+}
+
+#restart-button {
+  margin-top: 16px;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #f4b942;
+  outline-offset: 2px;
+}
+
+#attempts {
+  margin-top: 24px;
+  font-weight: 700;
+}
+
+#feedback {
+  min-height: 24px;
+  line-height: 1.5;
+}
+
+@media (max-width: 380px) {
+  .game {
+    padding: 24px;
+  }
+
+  .guess-controls {
+    flex-direction: column;
+  }
+}

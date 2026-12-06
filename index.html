@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo de Adivinhar o Número</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <h1>Jogo de Adivinhar o Número</h1>
+    <p class="instructions">Pense em um número de 1 a 10. Você tem 5 tentativas para acertar.</p>
+
+    <form id="guess-form">
+      <label for="guess">Qual é o seu palpite?</label>
+      <div class="guess-controls">
+        <input
+          id="guess"
+          name="guess"
+          type="text"
+          inputmode="numeric"
+          autocomplete="off"
+          placeholder="Digite um número"
+          aria-describedby="feedback"
+        >
+        <button type="submit">Adivinhar</button>
+      </div>
+    </form>
+
+    <button id="restart-button" type="button" hidden>Jogar novamente</button>
+    <p id="attempts">Tentativas: 0 de 5</p>
+    <p id="feedback" aria-live="polite">Digite um número inteiro entre 1 e 10.</p>
+  </main>
+</body>
+</html>
